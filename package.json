@@ -1,22 +1,30 @@
 {
   "name": "vitesse-monorepo",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "MIT",
   "packageManager": "pnpm@10.19.0",
+  "description": "",
+  "license": "MIT",
+  "main": "index.js",
   "engines": {
     "node": ">=22.14.0",
     "npm": ">=10.9.2",
     "pnpm": ">=10.19.0"
   },
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "lint:fix": "pnpm -r lint:fix"
+  },
   "devDependencies": {
     "@types/node": "^24.9.1",
+    "eslint": "^9.38.0",
+    "lint-staged": "^16.2.6",
+    "simple-git-hooks": "^2.13.1",
     "typescript": "^5.9.3"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm lint-staged"
+  },
+  "lint-staged": {
+    "*": "eslint --fix"
   }
 }

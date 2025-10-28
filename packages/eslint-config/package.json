@@ -1,0 +1,19 @@
+{
+  "name": "@vitesse-monorepo/eslint-config",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.19.0",
+  "description": "common eslint config",
+  "exports": {
+    ".": "./eslint.config.mjs",
+    "./create-config": "./create-config.mjs"
+  },
+  "scripts": {
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.1.0",
+    "eslint": "^9.38.0",
+    "eslint-plugin-format": "^1.0.2"
+  }
+}
