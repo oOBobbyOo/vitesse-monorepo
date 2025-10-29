@@ -12,8 +12,8 @@
     "lint:fix": "eslint --fix"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^6.1.0",
-    "eslint": "^9.38.0",
-    "eslint-plugin-format": "^1.0.2"
+    "@antfu/eslint-config": "catalog:dev",
+    "eslint": "catalog:dev",
+    "eslint-plugin-format": "catalog:dev"
   }
 }
