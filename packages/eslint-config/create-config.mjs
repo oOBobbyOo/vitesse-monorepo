@@ -6,6 +6,11 @@ export function createConfig(options) {
     typescript: true,
     formatters: true,
     css: true,
+    rules: {
+      'perfectionist/sort-imports': ['error', {
+        tsconfigRootDir: '.',
+      }],
+    },
     ...options,
   })
 }

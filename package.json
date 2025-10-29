@@ -11,6 +11,8 @@
     "pnpm": ">=10.19.0"
   },
   "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
     "lint": "pnpm -r lint",
     "lint:fix": "pnpm -r lint:fix"
   },
@@ -19,6 +21,8 @@
     "eslint": "^9.38.0",
     "lint-staged": "^16.2.6",
     "simple-git-hooks": "^2.13.1",
+    "tsdown": "^0.15.11",
+    "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   },
   "simple-git-hooks": {
