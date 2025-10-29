@@ -1,0 +1,28 @@
+{
+  // @see https://cspell.org/docs
+  "import": ["@cspell/dict-lorem-ipsum/cspell-ext.json"],
+  "dictionaries": ["custom-dictionary"],
+  "dictionaryDefinitions": [
+    {
+      "name": "custom-dictionary",
+      "path": "./.cspell/custom-dictionary.txt",
+      "addWords": true
+    }
+  ],
+  "ignorePaths": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/public/**",
+    "**/static/**",
+    "**/*.md",
+    "**/package.json",
+    "**/pnpm-lock.yaml",
+    ".cspell/**",
+    ".vscode/**",
+    ".gitignore",
+    ".npmrc",
+    "create-config.mjs",
+    "eslint.config.mjs",
+    "tsdown.config.ts"
+  ]
+}
