@@ -1,11 +1,18 @@
 {
   "name": "@vitesse-monorepo/eslint-config",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packageManager": "pnpm@10.19.0",
   "description": "common eslint config",
   "exports": {
     ".": "./eslint.config.mjs",
     "./create-config": "./create-config.mjs"
+  },
+  "files": [
+    "create-config.mjs",
+    "eslint.config.mjs"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "lint": "eslint",
